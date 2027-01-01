@@ -1,6 +1,6 @@
 {
- "version": 90,
- "updated_at": "2026-12-27T06:34:09+00:00",
+ "version": 120,
+ "updated_at": "2027-01-01T17:40:29+00:00",
  "cards": [
   {
    "id": "6-8-168a70a674e1",
@@ -16966,6 +16966,711 @@
    ],
    "explanation": "Moving the pitcher back balanced the game after pitchers had grown too dominant.",
    "added": "2026-12-27"
+  },
+  {
+   "id": "6-8-b7ecb48f986d",
+   "level": "6-8",
+   "topic": "earth and weather",
+   "fact": "The Dead Sea is a very salty lake. It is so salty that people float on top. You can lie back like you are on a bed!",
+   "question": "What happens when people get in the Dead Sea?",
+   "answer": "They float easily",
+   "wrong": [
+    "They sink fast",
+    "They turn green",
+    "They get very cold"
+   ],
+   "explanation": "All the salt makes the water push you up, so you float.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-78afd072c962",
+   "level": "6-8",
+   "topic": "earth and weather",
+   "fact": "Sometimes thunder happens in a snowstorm. This is called thundersnow. It does not happen very often.",
+   "question": "What is thunder in a snowstorm called?",
+   "answer": "Thundersnow",
+   "wrong": [
+    "Snowboom",
+    "Ice thunder",
+    "Snowflash"
+   ],
+   "explanation": "When a snowstorm has thunder and lightning, people call it thundersnow.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-2981706160a0",
+   "level": "6-8",
+   "topic": "animals",
+   "fact": "Emperor penguin dads have a big job. They hold the egg on their feet. A warm flap of skin covers it. They keep it safe for about two months!",
+   "question": "Where does an emperor penguin dad keep the egg?",
+   "answer": "On his feet",
+   "wrong": [
+    "In a nest of sticks",
+    "Under a rock",
+    "In the water"
+   ],
+   "explanation": "The dad keeps the egg on his feet under a warm flap of skin.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-434820fde6e6",
+   "level": "6-8",
+   "topic": "animals",
+   "fact": "Sharks have no bones at all! Their skeletons are made of cartilage. That is the same bendy stuff in your nose and ears. It is light and bendy.",
+   "question": "What is a shark's skeleton made of?",
+   "answer": "Cartilage",
+   "wrong": [
+    "Shells",
+    "Hard bones",
+    "Feathers"
+   ],
+   "explanation": "A shark's skeleton is made of cartilage, which is bendy like the tip of your nose.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-b9deb2df26ea",
+   "level": "6-8",
+   "topic": "oceans",
+   "fact": "A sea star has an eye at the end of each arm. The eyes are very simple. They only see blurry shapes. But they help the sea star find its way home.",
+   "question": "Where are a sea star's eyes?",
+   "answer": "At the end of each arm",
+   "wrong": [
+    "In the middle of its body",
+    "On its back",
+    "It has no eyes"
+   ],
+   "explanation": "Each arm of a sea star has a tiny eye at its tip.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-8c765eb94b68",
+   "level": "6-8",
+   "topic": "oceans",
+   "fact": "The blue whale is a huge ocean animal. Its tongue alone weighs about as much as an elephant! That is one heavy tongue.",
+   "question": "A blue whale's tongue weighs about as much as what?",
+   "answer": "An elephant",
+   "wrong": [
+    "A cat",
+    "A bicycle",
+    "A dog"
+   ],
+   "explanation": "A blue whale's tongue is so big it weighs about as much as an elephant.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-ec1c989fcf4e",
+   "level": "6-8",
+   "topic": "space",
+   "fact": "The Moon always shows us the same side. It spins at just the right speed as it goes around Earth. So from Earth, we never see its other side.",
+   "question": "What part of the Moon do we always see from Earth?",
+   "answer": "The same side",
+   "wrong": [
+    "A new side every night",
+    "Both sides at once",
+    "A new side every week"
+   ],
+   "explanation": "The Moon spins in a way that keeps the same side facing Earth.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-c44d49e02d11",
+   "level": "6-8",
+   "topic": "the human body",
+   "fact": "When you sneeze, your eyes close all by themselves. You do not have to think about it. Your body just does it!",
+   "question": "What do your eyes do when you sneeze?",
+   "answer": "They close",
+   "wrong": [
+    "They open wide",
+    "They look up",
+    "They turn to the side"
+   ],
+   "explanation": "Closing your eyes during a sneeze is a reflex, so your body does it on its own.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-d7eb42511db6",
+   "level": "6-8",
+   "topic": "the human body",
+   "fact": "You cannot breathe and swallow at the same time. Each time you swallow, your breathing stops for a tiny moment. A little flap in your throat keeps food out of your air pipe.",
+   "question": "What stops for a tiny moment when you swallow?",
+   "answer": "Your breathing",
+   "wrong": [
+    "Your heartbeat",
+    "Your blinking",
+    "Your hearing"
+   ],
+   "explanation": "Your breathing pauses while you swallow so food goes down the right pipe.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-9a9643dcd9b2",
+   "level": "6-8",
+   "topic": "geography and countries",
+   "fact": "The tallest waterfall on land is called Angel Falls. It is in the country of Venezuela. The water falls so far that some of it turns into mist before it lands.",
+   "question": "In which country is the tallest waterfall on land?",
+   "answer": "Venezuela",
+   "wrong": [
+    "Canada",
+    "Iceland",
+    "Egypt"
+   ],
+   "explanation": "Angel Falls in Venezuela is the tallest waterfall on land.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-73d302e2d3f2",
+   "level": "6-8",
+   "topic": "geography and countries",
+   "fact": "Canada has a red and white flag. In the middle is a big red maple leaf. The maple leaf is a symbol of Canada.",
+   "question": "What is in the middle of Canada's flag?",
+   "answer": "A red maple leaf",
+   "wrong": [
+    "A white star",
+    "A red sun",
+    "A green tree"
+   ],
+   "explanation": "Canada's flag shows a red maple leaf, which is a symbol of Canada.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-46bbc5ddbc5e",
+   "level": "6-8",
+   "topic": "plants and food",
+   "fact": "Ripe cranberries can bounce like tiny balls! They have little pockets of air inside. Farmers bounce them to find the good ones.",
+   "question": "What can ripe cranberries do?",
+   "answer": "Bounce",
+   "wrong": [
+    "Glow",
+    "Sing",
+    "Fly"
+   ],
+   "explanation": "Tiny air pockets inside ripe cranberries make them bounce.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-a85d2760fb15",
+   "level": "6-8",
+   "topic": "sports and games",
+   "fact": "In checkers, pieces move across the board. If your piece reaches the far side, it becomes a king! You stack another piece on top to show it. A king can move forward and backward.",
+   "question": "In checkers, what does a piece become when it reaches the far side?",
+   "answer": "A king",
+   "wrong": [
+    "A queen",
+    "A knight",
+    "A castle"
+   ],
+   "explanation": "A checkers piece that reaches the far side becomes a king and can move both forward and backward.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-0689d61dedd1",
+   "level": "6-8",
+   "topic": "science and inventions",
+   "fact": "Venus spins very slowly. It takes longer to spin around once than to go around the Sun! So on Venus, one spin is longer than one year.",
+   "question": "On Venus, what takes longer than a year?",
+   "answer": "Spinning around once",
+   "wrong": [
+    "A week",
+    "A month",
+    "A night on Earth"
+   ],
+   "explanation": "Venus spins so slowly that one full spin takes longer than one trip around the Sun.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-4463ce9f9530",
+   "level": "9-12",
+   "topic": "animals",
+   "fact": "Goats have pupils shaped like sideways rectangles instead of circles. This wide shape helps them see almost all the way around without turning their heads. It lets them spot a predator sneaking up while they are busy eating grass.",
+   "question": "What shape are a goat's pupils?",
+   "answer": "Sideways rectangles",
+   "wrong": [
+    "Perfect circles",
+    "Tall, thin slits",
+    "Tiny triangles"
+   ],
+   "explanation": "A goat's rectangle-shaped pupils give it a super-wide view so it can watch for danger while it grazes.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-6ee3dfd80b9b",
+   "level": "9-12",
+   "topic": "animals",
+   "fact": "Giant pandas can spend 10 to 16 hours a day eating. Bamboo makes up almost all of their diet, but it has very little energy in it. To get enough energy, a panda has to munch huge amounts of bamboo every single day.",
+   "question": "Why do giant pandas spend so many hours eating each day?",
+   "answer": "Bamboo has very little energy in it",
+   "wrong": [
+    "They have two stomachs to fill",
+    "Bamboo is hard to find",
+    "They only eat once a week"
+   ],
+   "explanation": "Bamboo is low in energy, so pandas must eat tons of it, sometimes for more than half the day.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-7b85c1008e15",
+   "level": "6-8",
+   "topic": "history",
+   "fact": "Long ago, winners at the Olympic Games did not get medals. They got a crown made of olive leaves. They wore it on their heads.",
+   "question": "What did winners at the old Olympic Games get?",
+   "answer": "A crown of olive leaves",
+   "wrong": [
+    "A gold medal",
+    "A silver cup",
+    "A big cake"
+   ],
+   "explanation": "Old Olympic winners wore a crown of olive leaves instead of a medal.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "6-8-b42c2a1b006f",
+   "level": "6-8",
+   "topic": "history",
+   "fact": "In movies, Viking helmets often have horns. But real Viking helmets had no horns. Horns were made up long after the Vikings lived.",
+   "question": "What do movie Viking helmets have that real ones did not?",
+   "answer": "Horns",
+   "wrong": [
+    "A chin strap",
+    "A round top",
+    "A metal dome"
+   ],
+   "explanation": "Real Viking helmets had no horns; the horns were made up later.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-140b63a8719a",
+   "level": "9-12",
+   "topic": "space",
+   "fact": "Jupiter's moon Io is the most volcanically active place in our solar system. It has hundreds of volcanoes, and some blast material hundreds of kilometers up into space. Jupiter's strong gravity squeezes and stretches Io, which heats up its insides.",
+   "question": "Which place is the most volcanically active in our solar system?",
+   "answer": "Io, a moon of Jupiter",
+   "wrong": [
+    "Mars",
+    "Earth's Moon",
+    "Titan, a moon of Saturn"
+   ],
+   "explanation": "Jupiter's gravity constantly squeezes Io, keeping its insides hot enough to power hundreds of volcanoes.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-42941b1f5024",
+   "level": "9-12",
+   "topic": "the human body",
+   "fact": "Every time you swallow, a small flap in your throat called the epiglottis folds down over your windpipe. This keeps food and drinks heading to your stomach instead of your lungs. Because of this flap, your breathing pauses for a moment each time you swallow.",
+   "question": "What is the name of the flap that covers your windpipe when you swallow?",
+   "answer": "The epiglottis",
+   "wrong": [
+    "The eardrum",
+    "The tonsil",
+    "The diaphragm"
+   ],
+   "explanation": "The epiglottis closes over your windpipe so food goes down the right tube.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-0e25e4e5c0b1",
+   "level": "9-12",
+   "topic": "earth and weather",
+   "fact": "Every year, winds carry millions of tons of dust from the Sahara Desert in Africa all the way across the Atlantic Ocean. Some of this dust lands in the Amazon rainforest in South America. The dust contains nutrients that help feed the rainforest's plants, so a desert helps a jungle grow!",
+   "question": "How does the Sahara Desert help the Amazon rainforest?",
+   "answer": "Its dust blows across the ocean and feeds the plants",
+   "wrong": [
+    "Its heat makes the rainforest rainier",
+    "Its sand builds new riverbanks in the Amazon",
+    "Its winds spread rainforest seeds back to Africa"
+   ],
+   "explanation": "Sahara dust carries nutrients across the Atlantic Ocean, and when it lands in the Amazon it acts like fertilizer for the plants.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-4fdd23aecf75",
+   "level": "9-12",
+   "topic": "earth and weather",
+   "fact": "Some sand dunes can make a loud humming or booming sound, almost like a low airplane engine. This happens when sand slides down the steep side of the dune and the grains rub against each other. Scientists call these singing sand dunes, and they are found in deserts in places like China, Morocco, and California.",
+   "question": "What makes a singing sand dune hum or boom?",
+   "answer": "Sand grains sliding and rubbing down the dune",
+   "wrong": [
+    "Wind whistling through holes in the dune",
+    "Animals calling from tunnels under the sand",
+    "Thunder echoing off the dune's hard sides"
+   ],
+   "explanation": "When sand slides down a steep dune, the grains rubbing together create a deep humming sound.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-297a869a99b5",
+   "level": "9-12",
+   "topic": "oceans",
+   "fact": "A box jellyfish has 24 eyes, even though it has no brain! Its eyes sit in four groups around its bell-shaped body. Some of the eyes can even see shapes and light, which helps the jellyfish steer around objects in the water.",
+   "question": "How many eyes does a box jellyfish have?",
+   "answer": "24",
+   "wrong": [
+    "2",
+    "8",
+    "100"
+   ],
+   "explanation": "Box jellyfish have 24 eyes in four groups, and they use them to steer without a brain.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-73b916ca6838",
+   "level": "9-12",
+   "topic": "oceans",
+   "fact": "There are lakes at the bottom of the ocean! In places like the Gulf of Mexico, some water is so much saltier than the seawater around it that it is heavier and sinks. It collects in pools on the seafloor that even have their own shorelines.",
+   "question": "Why does the water in underwater lakes sink to the seafloor?",
+   "answer": "It is much saltier and heavier",
+   "wrong": [
+    "It is much colder and frozen",
+    "It is full of sand",
+    "It is pulled down by the Moon"
+   ],
+   "explanation": "Extra-salty water is heavier than normal seawater, so it sinks and forms pools on the ocean floor.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-60095fe68e97",
+   "level": "9-12",
+   "topic": "science and inventions",
+   "fact": "The first computer mouse was built in the 1960s by inventor Douglas Engelbart and his team. Its case was made of wood, and it rolled on two small metal wheels. It was called a mouse because its cord looked like a tail!",
+   "question": "What was the case of the first computer mouse made of?",
+   "answer": "Wood",
+   "wrong": [
+    "Metal",
+    "Glass",
+    "Rubber"
+   ],
+   "explanation": "Douglas Engelbart's first mouse was a wooden box with two metal wheels underneath.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-67885bf72b15",
+   "level": "9-12",
+   "topic": "geography and countries",
+   "fact": "In the cold Bering Strait, two small islands called Big Diomede and Little Diomede sit only about 4 kilometers (2.5 miles) apart. Big Diomede belongs to Russia, and Little Diomede belongs to the United States. The International Date Line runs between them, so Big Diomede's calendar is almost a whole day ahead!",
+   "question": "Which two countries own the Diomede Islands, which sit only about 4 kilometers apart?",
+   "answer": "Russia and the United States",
+   "wrong": [
+    "Canada and the United States",
+    "Russia and Japan",
+    "Norway and Russia"
+   ],
+   "explanation": "Big Diomede belongs to Russia and Little Diomede belongs to the United States, with the International Date Line running between them.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-624ef42d848a",
+   "level": "9-12",
+   "topic": "history",
+   "fact": "In 1783 in France, the very first passengers to ride in a hot air balloon were not people. They were a sheep, a duck, and a rooster! They floated for about 8 minutes and landed safely. Soon after, humans took their first balloon ride too.",
+   "question": "Who were the first passengers to ride in a hot air balloon?",
+   "answer": "A sheep, a duck, and a rooster",
+   "wrong": [
+    "Two French brothers",
+    "A dog, a cat, and a horse",
+    "A king and a queen"
+   ],
+   "explanation": "Inventors sent animals up first to check that flying in a balloon was safe.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-805a3c9d6d0d",
+   "level": "9-12",
+   "topic": "history",
+   "fact": "In 1947, a computer at Harvard University stopped working properly. Workers opened it up and found a real moth stuck inside! They taped the moth into their logbook and wrote that it was the first actual case of a bug being found. That moth is still kept in a museum today.",
+   "question": "What did workers find inside a broken computer in 1947?",
+   "answer": "A real moth",
+   "wrong": [
+    "A spider web",
+    "A mouse",
+    "A loose coin"
+   ],
+   "explanation": "Engineers already called machine problems 'bugs', so finding a real insect inside the computer was a funny joke they wrote down.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-727bd76f62bc",
+   "level": "9-12",
+   "topic": "plants and food",
+   "fact": "An artichoke is actually a flower bud that people pick before it opens. If a farmer leaves it on the plant, it blooms into a big, fuzzy purple flower that looks a bit like a thistle.",
+   "question": "What part of the plant is the artichoke we eat?",
+   "answer": "A flower bud",
+   "wrong": [
+    "A root",
+    "A seed pod",
+    "A leafy stem"
+   ],
+   "explanation": "Artichokes are unopened flower buds, and they bloom purple if left to grow.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "9-12-3bc59e6c9fe8",
+   "level": "9-12",
+   "topic": "sports and games",
+   "fact": "Many of the curling stones used at the Winter Olympics are carved from granite found on Ailsa Craig, a tiny island off the coast of Scotland where no people live. This special granite is very hard and does not soak up water, so it does not crack easily on the ice. Each curling stone can weigh up to about 20 kilograms!",
+   "question": "Where does the granite for many Olympic curling stones come from?",
+   "answer": "A tiny island off the coast of Scotland",
+   "wrong": [
+    "A mountain in Switzerland",
+    "A frozen lake in Canada",
+    "A volcano in Iceland"
+   ],
+   "explanation": "Ailsa Craig, a small island near Scotland, has super-tough granite that is perfect for curling stones.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-b2ecd26372d7",
+   "level": "13+",
+   "topic": "space",
+   "fact": "Astronauts on the International Space Station are not floating because gravity disappears. At the station's height, Earth's gravity is still about 90 percent as strong as on the ground. They float because the station and everyone inside are in constant free fall, moving sideways so fast that they keep falling around Earth instead of into it.",
+   "question": "Why do astronauts float inside the International Space Station?",
+   "answer": "They are constantly falling around Earth",
+   "wrong": [
+    "There is no gravity in space",
+    "The station's engines push them upward",
+    "Earth's gravity is too weak that high up to pull them"
+   ],
+   "explanation": "The station moves sideways so fast that as it falls, Earth's surface curves away beneath it, so everyone aboard falls together and feels weightless.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-2c9fdc0ae594",
+   "level": "13+",
+   "topic": "space",
+   "fact": "Neptune looks blue mainly because of methane gas in its atmosphere. Methane absorbs the red part of the sunlight hitting the planet. The remaining bluer light is scattered back out into space, giving Neptune its pale blue color. Famous Voyager photos made it look deep blue only because the images were color-enhanced.",
+   "question": "What makes Neptune appear blue?",
+   "answer": "Methane gas absorbs red light",
+   "wrong": [
+    "Its surface is covered by oceans",
+    "It reflects the blue color of nearby stars",
+    "Its rings glow blue"
+   ],
+   "explanation": "When methane soaks up the red part of sunlight, mostly blue light is reflected back, so that is the color we see.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-ef3583cf3b8d",
+   "level": "13+",
+   "topic": "animals",
+   "fact": "Nectar starts out as a thin, watery liquid, so honeybees must process it before it becomes honey. Worker bees add enzymes that break down its sugars. They then fan their wings over the honeycomb, and the moving air evaporates extra water until the nectar turns thick. Finally, they seal each cell with a beeswax cap.",
+   "question": "How do worker bees thicken nectar into honey?",
+   "answer": "By fanning their wings to evaporate water",
+   "wrong": [
+    "By mixing pollen in to soak up water",
+    "By sealing it in wax right away",
+    "By storing it underground to cool"
+   ],
+   "explanation": "Wing-fanning moves air over the comb, evaporating water until the nectar becomes thick honey.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-ad3ee5283cc2",
+   "level": "13+",
+   "topic": "animals",
+   "fact": "Crickets are cold-blooded, so their body temperature rises and falls with the air around them. On warm nights their muscles work faster, which makes them chirp more quickly. The link is so dependable that in 1897 a scientist named Amos Dolbear wrote a formula for estimating temperature by counting chirps.",
+   "question": "Why do crickets chirp faster on warm nights?",
+   "answer": "Warmer air makes their muscles work faster",
+   "wrong": [
+    "Fewer predators hunt when it is warm",
+    "They chirp to cool their bodies down",
+    "Brighter moonlight excites them"
+   ],
+   "explanation": "Because crickets are cold-blooded, heat speeds up their muscles, so their chirping speeds up too.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-a5516f9e973c",
+   "level": "13+",
+   "topic": "the human body",
+   "fact": "When you talk, you hear your voice in two ways: through sound waves in the air and through vibrations that travel through the bones of your skull. This bone conduction boosts the lower pitches, making your voice sound deeper and fuller to you. A recording captures only the air-carried sound, which is why your recorded voice can sound higher and unfamiliar.",
+   "question": "Why does your own voice often sound different on a recording?",
+   "answer": "The recording misses the sound carried through your skull bones",
+   "wrong": [
+    "Microphones raise the pitch of every sound",
+    "Your vocal cords tighten when you know you're being recorded",
+    "Recordings add an echo that changes your voice"
+   ],
+   "explanation": "Vibrations through your skull make your voice sound deeper to you, but a microphone only picks up the sound traveling through the air.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-57e38df6db6c",
+   "level": "13+",
+   "topic": "the human body",
+   "fact": "Food doesn't just fall down to your stomach. Muscles in the walls of your esophagus squeeze in rippling waves, pushing each swallowed bite along, a process called peristalsis. Because of these muscle waves, astronauts can swallow in space, and you could even swallow while hanging upside down.",
+   "question": "What process moves swallowed food down the esophagus?",
+   "answer": "Peristalsis, waves of muscle squeezing",
+   "wrong": [
+    "Gravity pulling food straight down",
+    "Stomach acid sucking food downward",
+    "Air pressure from the lungs"
+   ],
+   "explanation": "Peristalsis uses rippling muscle contractions, so swallowing works even without gravity's help.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-48a90e4b1685",
+   "level": "13+",
+   "topic": "earth and weather",
+   "fact": "Sometimes you can see gray streaks hanging beneath a cloud like a curtain that stops in midair. These streaks are called virga. They form when raindrops or snowflakes fall into a layer of very dry air and evaporate before they ever reach the ground.",
+   "question": "What happens to the falling rain or snow in virga?",
+   "answer": "It evaporates before reaching the ground",
+   "wrong": [
+    "It freezes into hail in midair",
+    "It gets blown back up into the cloud",
+    "It turns into fog when it lands"
+   ],
+   "explanation": "Dry air below the cloud soaks up the falling water as vapor, so the streaks fade away before touching the ground.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-c708f20977c4",
+   "level": "13+",
+   "topic": "earth and weather",
+   "fact": "Spring tides, which bring the highest high tides and the lowest low tides, have nothing to do with the season of spring. They happen about twice a month, around the new moon and the full moon. At those times, the Sun, Moon, and Earth line up, and the Sun's and Moon's gravitational pulls combine to stretch the oceans more.",
+   "question": "What causes spring tides?",
+   "answer": "The Sun and Moon lining up with Earth so their pulls combine",
+   "wrong": [
+    "Melting snow raising sea levels each spring",
+    "The Moon sitting at a right angle to the Sun",
+    "Warmer spring water expanding in the oceans"
+   ],
+   "explanation": "When the Sun and Moon line up with Earth, their gravity adds together, making tides extra high and extra low.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-36cdc0d9cd88",
+   "level": "13+",
+   "topic": "oceans",
+   "fact": "Freshwater freezes at 0°C, but typical seawater doesn't freeze until about -2°C (28.4°F). The dissolved salt gets in the way of water molecules as they try to lock together into the orderly pattern of an ice crystal. The ocean has to get even colder before ice can form.",
+   "question": "Why does seawater freeze at a lower temperature than freshwater?",
+   "answer": "Dissolved salt gets in the way of ice crystals forming",
+   "wrong": [
+    "Constant waves keep the water moving too fast to freeze",
+    "Deep-ocean pressure squeezes the water and stops ice from forming",
+    "Seawater holds extra oxygen that traps heat"
+   ],
+   "explanation": "Salt particles interrupt the neat crystal pattern water molecules need, so seawater must get colder than 0°C to freeze.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-1f44923391e9",
+   "level": "13+",
+   "topic": "oceans",
+   "fact": "When waves push water toward a beach, that water has to flow back out to sea somehow. It often escapes through a narrow gap, such as a break in a sandbar, forming a fast, concentrated stream called a rip current. Rip currents pull swimmers away from shore, not underwater, which is why experts advise swimming parallel to the beach to escape one.",
+   "question": "What causes a rip current to form?",
+   "answer": "Water pushed ashore by waves flowing back out through a narrow gap",
+   "wrong": [
+    "Strong winds pulling surface water straight down",
+    "Small underwater earthquakes shaking the seafloor",
+    "The Moon's gravity lifting water away from the beach"
+   ],
+   "explanation": "Waves pile water up near shore, and when it rushes back out through a narrow channel, it creates a powerful seaward current.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-db66769d7686",
+   "level": "13+",
+   "topic": "geography and countries",
+   "fact": "During the last Ice Age, an ice sheet up to about 3 kilometers thick pressed down on Scandinavia and pushed the land lower into Earth's mantle. When the ice melted, that enormous weight disappeared, and the land began slowly springing back up. Around the Gulf of Bothnia, the ground is still rising by up to about a centimeter each year, a process called post-glacial rebound.",
+   "question": "Why is land around the Gulf of Bothnia in Scandinavia still slowly rising?",
+   "answer": "It is rebounding after heavy Ice Age ice melted",
+   "wrong": [
+    "Volcanoes are pushing magma under it",
+    "Two tectonic plates are colliding there",
+    "Rivers are piling up sand along the coast"
+   ],
+   "explanation": "Removing the weight of a thick ice sheet lets the compressed land gradually rise back up, like a mattress recovering after someone gets off it.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-119c0912b581",
+   "level": "13+",
+   "topic": "geography and countries",
+   "fact": "The Namib Desert along Africa's southwest coast gets very little rain, yet many of its plants and animals survive on fog. The cold Benguela Current flows past the coast and chills the air above it, causing moisture to condense into thick fog that drifts inland. Some Namib beetles even tilt their bodies into the fog so droplets collect and roll down to their mouths.",
+   "question": "What causes the fog that supplies water to life in the Namib Desert?",
+   "answer": "Air cooled by the cold Benguela Current",
+   "wrong": [
+    "Steam rising from hot desert sand",
+    "Melting snow from nearby mountains",
+    "Geysers releasing steam along the coast"
+   ],
+   "explanation": "The cold Benguela Current cools the air over the ocean, making its moisture condense into fog that blows inland over the desert.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-f0222bbbe40e",
+   "level": "13+",
+   "topic": "science and inventions",
+   "fact": "A metal spoon and a wooden spoon left in the same drawer are the same temperature, yet the metal one feels much colder. This happens because metal is an excellent thermal conductor, so it pulls heat away from your skin very quickly. Wood is a poor conductor, so it draws heat away slowly. Your skin senses how fast it is losing heat, not the object's actual temperature.",
+   "question": "Why does a metal spoon feel colder than a wooden spoon in the same drawer?",
+   "answer": "Metal pulls heat from your skin faster",
+   "wrong": [
+    "Metal is actually at a lower temperature",
+    "Wood produces its own heat",
+    "Metal reflects warmth away from the air"
+   ],
+   "explanation": "Because metal conducts heat so well, it drains warmth from your fingers quickly, which your skin interprets as cold.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-5ed2ee9a33d6",
+   "level": "13+",
+   "topic": "sports and games",
+   "fact": "The lane lines in Olympic swimming pools do more than mark each swimmer's path. They are made of plastic discs threaded on a cable, and the discs spin when waves hit them. This spinning absorbs the waves' energy, so the choppy water a swimmer makes doesn't spill over and slow down the racers in the next lanes.",
+   "question": "How do the spinning discs on racing lane lines help swimmers?",
+   "answer": "They absorb wave energy so waves don't slow swimmers in other lanes",
+   "wrong": [
+    "They push water forward to help swimmers go faster",
+    "They keep the pool water warm during races",
+    "They measure each swimmer's speed as they pass"
+   ],
+   "explanation": "Spinning discs turn wave energy into motion, calming the water so each swimmer races in smoother conditions.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-74627ed29916",
+   "level": "13+",
+   "topic": "history",
+   "fact": "Roman aqueducts carried water to cities without any pumps. Engineers built them with a very gentle, steady downward slope, so gravity pulled the water along the whole way. The aqueduct feeding the Pont du Gard in France drops only about 12 meters over roughly 50 kilometers.",
+   "question": "What moved the water along Roman aqueducts?",
+   "answer": "Gravity, thanks to a gentle downward slope",
+   "wrong": [
+    "Teams of workers turning pumps",
+    "Windmills pushing the water",
+    "Steam-powered engines"
+   ],
+   "explanation": "By keeping a slight, constant slope, Roman engineers let gravity do all the work of moving water to their cities.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-1e6eb5756d43",
+   "level": "13+",
+   "topic": "history",
+   "fact": "For centuries, sailors struggled to find their longitude, or east-west position, at sea. The solution was to compare the local time, found from the sun, with the time at a home port. Every hour of difference equals 15 degrees of longitude. In the 1700s, clockmaker John Harrison built a marine chronometer accurate enough to keep home-port time on a rocking ship.",
+   "question": "How did John Harrison's chronometer help sailors find their longitude?",
+   "answer": "It kept home-port time to compare with local time",
+   "wrong": [
+    "It pointed toward the North Pole like a compass",
+    "It measured how deep the ocean was",
+    "It tracked the ship's speed through the water"
+   ],
+   "explanation": "Because each hour of time difference equals 15 degrees of longitude, an accurate clock let sailors calculate how far east or west they had traveled.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "13plus-e52cf44b313f",
+   "level": "13+",
+   "topic": "plants and food",
+   "fact": "Green bell peppers are not a separate variety. They are simply peppers picked before they fully ripen. If left on the plant, the chlorophyll that makes them green breaks down and pigments called carotenoids build up, turning them red, orange, or yellow depending on the variety. That is also why red peppers usually taste sweeter: they have had more time to develop sugars.",
+   "question": "What is a green bell pepper, compared to a red one?",
+   "answer": "An unripe pepper picked earlier",
+   "wrong": [
+    "A completely different species of plant",
+    "A pepper grown without sunlight",
+    "A pepper that has been cooked briefly"
+   ],
+   "explanation": "Green peppers turn red, orange, or yellow as chlorophyll breaks down and carotenoid pigments build up during ripening.",
+   "added": "2027-01-01"
   }
  ]
 }
